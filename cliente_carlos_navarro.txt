@@ -1,0 +1,44 @@
+=====================================
+INFORMACIÓN DEL CLIENTE
+=====================================
+
+DATOS PERSONALES
+----------------
+DNI: 25173576F
+Código Cliente: 180175
+Nombre: Carlos Navarro Rubio
+Teléfono: 606358620
+Email: satferroser@gmail.com
+Fecha de Nacimiento: 18/01/1975
+
+DIRECCIÓN
+---------
+Avenida Navas 5, Esc.1 3-A
+50171 - La Puebla de Alfindén (Zaragoza)
+
+TARJETAS DE CRÉDITO
+-------------------
+1. Tarjeta: 4907 6002 0069 8010
+   Vencimiento: 31/12/2028
+
+2. Tarjeta: 4918 4600 3189 2366
+   Vencimiento: 31/08/2028
+
+CUENTAS BANCARIAS
+-----------------
+1. IBAN: ES42 2085 0141 9903 3019 5765
+   Saldo: 1.218,57 €
+
+2. IBAN: ES41 2085 0141 9003 3053 7567
+   Saldo: 1.631,59 €
+
+3. IBAN: ES95 2085 0141 9503 3070 3287
+   Saldo: 11.036,38 €
+
+RESUMEN FINANCIERO
+------------------
+Total en cuentas: 13.886,54 €
+Número de cuentas: 3
+Número de tarjetas: 2
+
+=====================================

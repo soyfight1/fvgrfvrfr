@@ -1,0 +1,46 @@
+=====================================
+INFORMACIÓN DEL CLIENTE
+=====================================
+
+DATOS PERSONALES
+----------------
+DNI: 18424482X
+Código Cliente: 190466
+Nombre: Jose Reina Garcia
+Teléfono: 655585325
+Fecha de Nacimiento: 19/04/1966
+
+DIRECCIÓN
+---------
+Plaza Paraíso 32, 1º Izda
+44770 - Escucha (Teruel)
+
+TARJETAS DE CRÉDITO
+-------------------
+1. Tarjeta: 4907 6002 1504 2014
+   Vencimiento: 31/05/2027
+
+2. Tarjeta: 4918 4600 8138 2524
+   Vencimiento: 30/11/2029
+
+CUENTAS BANCARIAS
+-----------------
+1. IBAN: ES86 2085 4058 1101 0096 2476
+   Saldo: 11.100,73 €
+
+2. IBAN: ES42 2085 4058 1603 3004 2394
+   Saldo: 6.806,37 €
+
+3. IBAN: ES83 2085 4058 1603 3010 8877
+   Saldo: 312,42 €
+
+4. IBAN: ES28 2085 4058 1309 3002 8630
+   Saldo: 11.724,41 €
+
+RESUMEN FINANCIERO
+------------------
+Total en cuentas: 29.943,93 €
+Número de cuentas: 4
+Número de tarjetas: 2
+
+=====================================

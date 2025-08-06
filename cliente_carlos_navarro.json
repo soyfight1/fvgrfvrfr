@@ -1,0 +1,45 @@
+{
+  "dni": "25173576F",
+  "codigo_cliente": "180175",
+  "datos_personales": {
+    "nombre": "Carlos Navarro Rubio",
+    "telefono": "606358620",
+    "email": "satferroser@gmail.com",
+    "fecha_nacimiento": "1975-01-18",
+    "direccion": {
+      "calle": "AV NAVAS 5 ESC.1 3-A",
+      "localidad": "LA PUEBLA DE ALFINDEN",
+      "provincia": "ZARAGOZA",
+      "codigo_postal": "50171"
+    }
+  },
+  "tarjetas_credito": [
+    {
+      "numero": "4907600200698010",
+      "fecha_vencimiento": "2028-12-31"
+    },
+    {
+      "numero": "4918460031892366",
+      "fecha_vencimiento": "2028-08-31"
+    }
+  ],
+  "cuentas_bancarias": [
+    {
+      "iban": "ES4220850141990330195765",
+      "saldo": "1218.57€"
+    },
+    {
+      "iban": "ES4120850141900330537567",
+      "saldo": "1631.59€"
+    },
+    {
+      "iban": "ES9520850141950330703287",
+      "saldo": "11036.38€"
+    }
+  ],
+  "resumen_financiero": {
+    "total_saldos": "13886.54€",
+    "numero_cuentas": 3,
+    "numero_tarjetas": 2
+  }
+}

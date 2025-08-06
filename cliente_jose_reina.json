@@ -1,0 +1,48 @@
+{
+  "dni": "18424482X",
+  "codigo_cliente": "190466",
+  "datos_personales": {
+    "nombre": "Jose Reina Garcia",
+    "telefono": "655585325",
+    "fecha_nacimiento": "1966-04-19",
+    "direccion": {
+      "calle": "PZ PARAISO 32 1 IZDA",
+      "localidad": "ESCUCHA",
+      "provincia": "TERUEL",
+      "codigo_postal": "44770"
+    }
+  },
+  "tarjetas_credito": [
+    {
+      "numero": "4907600215042014",
+      "fecha_vencimiento": "2027-05-31"
+    },
+    {
+      "numero": "4918460081382524",
+      "fecha_vencimiento": "2029-11-30"
+    }
+  ],
+  "cuentas_bancarias": [
+    {
+      "iban": "ES8620854058110100962476",
+      "saldo": "11100.73€"
+    },
+    {
+      "iban": "ES4220854058160330042394",
+      "saldo": "6806.37€"
+    },
+    {
+      "iban": "ES8320854058160330108877",
+      "saldo": "312.42€"
+    },
+    {
+      "iban": "ES2820854058130930028630",
+      "saldo": "11724.41€"
+    }
+  ],
+  "resumen_financiero": {
+    "total_saldos": "29943.93€",
+    "numero_cuentas": 4,
+    "numero_tarjetas": 2
+  }
+}

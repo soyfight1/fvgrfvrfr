@@ -1,0 +1,41 @@
+=====================================
+INFORMACIÓN DEL CLIENTE
+=====================================
+
+DATOS PERSONALES
+----------------
+DNI: 25432260X
+Código Cliente: 160566
+Nombre: Cesar Augusto Sanchez Diez
+Teléfono: 601396406
+Email: zanchez1605@gmail.com
+Fecha de Nacimiento: 16/05/1966
+
+DIRECCIÓN
+---------
+Calle Isla Gomera 3, Bloque A, 4º B
+50015 - Zaragoza (Zaragoza)
+
+TARJETAS DE CRÉDITO
+-------------------
+1. Tarjeta: 4921 6306 5457 4641
+   Vencimiento: 30/04/2028
+
+CUENTAS BANCARIAS
+-----------------
+1. IBAN: ES92 2085 0165 1603 3048 1942
+   Saldo: 166.657,12 €
+
+2. IBAN: ES88 2085 0187 5603 0001 6492
+   Saldo: 5.445,01 €
+
+3. IBAN: ES45 2085 0187 5003 0001 6590
+   Saldo: 655,86 €
+
+RESUMEN FINANCIERO
+------------------
+Total en cuentas: 172.757,99 €
+Número de cuentas: 3
+Número de tarjetas: 1
+
+=====================================

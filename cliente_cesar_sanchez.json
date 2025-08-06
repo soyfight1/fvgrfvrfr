@@ -1,0 +1,41 @@
+{
+  "dni": "25432260X",
+  "codigo_cliente": "160566",
+  "datos_personales": {
+    "nombre": "Cesar Augusto Sanchez Diez",
+    "telefono": "601396406",
+    "email": "zanchez1605@gmail.com",
+    "fecha_nacimiento": "1966-05-16",
+    "direccion": {
+      "calle": "CL ISLA GOMERA 3 BLOQUE-A,4-B",
+      "localidad": "ZARAGOZA",
+      "provincia": "ZARAGOZA",
+      "codigo_postal": "50015"
+    }
+  },
+  "tarjetas_credito": [
+    {
+      "numero": "4921630654574641",
+      "fecha_vencimiento": "2028-04-30"
+    }
+  ],
+  "cuentas_bancarias": [
+    {
+      "iban": "ES9220850165160330481942",
+      "saldo": "166657.12€"
+    },
+    {
+      "iban": "ES8820850187560300016492",
+      "saldo": "5445.01€"
+    },
+    {
+      "iban": "ES4520850187500300016590",
+      "saldo": "655.86€"
+    }
+  ],
+  "resumen_financiero": {
+    "total_saldos": "172757.99€",
+    "numero_cuentas": 3,
+    "numero_tarjetas": 1
+  }
+}
